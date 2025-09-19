@@ -1,0 +1,34 @@
+{
+  "name": "prodigy_bd_04",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Adams009/PRODIGY_BD_04#readme",
+  "bugs": {
+    "url": "https://github.com/Adams009/PRODIGY_BD_04/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adams009/PRODIGY_BD_04.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csurf": "^1.11.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.7.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.1",
+    "redis": "^5.8.2"
+  }
+}
