@@ -41,7 +41,7 @@ const login = async (req, res) => {
 
     res.cookie("token", token, {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production", // only true in prod
+        secure: false, //process.env.NODE_ENV === "production", // only true in prod
         sameSite: 'Lax', //Lax' in dev, 'Strict' in prod
         maxAge: 15 * 60 * 1000, // 15 minutes
     });

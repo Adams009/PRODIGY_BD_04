@@ -41,7 +41,7 @@ app.use('/api/search', searchRouter)
 app.use('/api/profile/update', updateRouter)
 app.use('/api/profile/delete',  deleteRouter)
 app.use('/api/login', loginRouter)
-app.use('/api/users/:id/role', updateUserRoleRouter)
+app.use('/api/users', updateUserRoleRouter)
 app.use('/api/users/delete',  bulkDeleteUsersRouter)
 
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));

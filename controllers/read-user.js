@@ -29,7 +29,7 @@ const read = async (req, res) => {
         }
 
         // Cache the result
-        await client.setEx(cacheKey, 3600, JSON.stringify(userResponse));
+        await client.setEx(cacheKey, "3600", JSON.stringify(userResponse));
 
         return res.status(200).json(userResponse)
 

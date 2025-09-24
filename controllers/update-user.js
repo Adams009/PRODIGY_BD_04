@@ -1,5 +1,6 @@
-import mongoose from "mongoose"
-import User from "../model/userModel.js"
+import mongoose from "mongoose";
+import User from "../model/userModel.js";
+import client from "../config/redis-config.js";
 
 function isValidEmail(email) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);

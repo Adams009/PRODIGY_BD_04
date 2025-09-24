@@ -1,5 +1,6 @@
 import mongoose from "mongoose";
-import User from "../model/userModel.js"
+import User from "../model/userModel.js";
+import client from "../config/redis-config.js";
 
 const deleted = async (req, res) => {
     const id = req.params.id
@@ -13,7 +14,7 @@ const deleted = async (req, res) => {
             return res.status(404).json({"Not Found" : "User not found"})
         }
 
-        if (req.user.id !== id) {
+        if (req.user.id !== id && req.user.role !== "admin") {
         return res.status(403).json({ "Forbidden": "You are not allowed to delete this user" });
         }
 

@@ -53,10 +53,11 @@ const readAll = async (req, res) => {
         }
 
         // Check if total users count is cached
+
         let totalUsers = await client.get(totalUsersKey);
         if (!totalUsers) {
             totalUsers = await User.countDocuments();
-            await client.setEx(totalUsersKey, 3600, totalUsers); // cache count for 1 hour
+            await client.setEx(totalUsersKey, "3600", totalUsers.toString()); // cache count for 1 hour
         } else {
             totalUsers = parseInt(totalUsers, 10);
         }
@@ -64,10 +65,11 @@ const readAll = async (req, res) => {
         const totalPages = Math.ceil(totalUsers / limitNumber);
 
         // Cache the page results
+
         await client.setEx(
             cacheKey,
-            3600,
-            JSON.stringify({ users, totalUsers, totalPages })
+            "3600",
+            JSON.stringify({ users, totalUsers: totalUsers.toString(), totalPages: totalPages.toString() })
         );
 
         const end = performance.now();

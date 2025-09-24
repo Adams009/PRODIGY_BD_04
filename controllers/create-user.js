@@ -1,5 +1,6 @@
-import User from '../model/userModel.js'
-import argon from 'argon2'
+import User from '../model/userModel.js';
+import argon from 'argon2';
+import client from '../config/redis-config.js';
 
 function isValidEmail(email) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);

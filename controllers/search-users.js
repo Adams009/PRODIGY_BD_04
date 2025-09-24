@@ -33,7 +33,7 @@ const searchUsers = async (req, res) => {
         const dbEnd = performance.now();
 
         // Cache the search results for 10 minutes
-        await client.setEx(cacheKey, 600, JSON.stringify(users));
+        await client.setEx(cacheKey, "600", JSON.stringify(users));
         const end = performance.now();
 
         console.log(`MongoDB read: ${(dbEnd - dbStart).toFixed(2)}ms, Total response: ${(end - start).toFixed(2)}ms`);

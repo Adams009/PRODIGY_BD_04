@@ -1,5 +1,6 @@
 import mongoose from "mongoose";
 import User from "../model/userModel.js";
+import client from "../config/redis-config.js";
 
 const bulkDeleteUsers = async (req, res) => {
     const { ids } = req.body; // expects an array of user IDs
