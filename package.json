@@ -19,9 +19,11 @@
     "start": "node app.js"
   },
   "dependencies": {
+    "@knfs-tech/csrf": "^1.1.1",
     "argon2": "^0.44.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
+    "csrf-shield": "^1.0.1",
     "csurf": "^1.11.0",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
@@ -29,6 +31,9 @@
     "ioredis": "^5.7.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.18.1",
-    "redis": "^5.8.2"
+    "redis": "^5.8.2",
+    "secure-csrf": "^2.0.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
   }
 }
